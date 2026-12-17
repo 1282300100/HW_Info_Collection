@@ -196,6 +196,9 @@ PublishScripts/
 _nuget/
 .claude/
 *.nupkg
+# Project-local SQLite native runtime required at deployment
+!HW_info/sqlite/x64/SQLite.Interop.dll
+!HW_info/sqlite/x86/SQLite.Interop.dll
 # NuGet Symbol Packages
 *.snupkg
 # The packages folder can be ignored because of Package Restore
