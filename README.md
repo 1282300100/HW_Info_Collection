@@ -1,3 +1,5 @@
+# HW_Info_Collection
+
 ### 简介
 快速批量收集电脑系统硬件信息，发送到服务端，可作资产管理。   
 
@@ -34,4 +36,3 @@ http://ip:51528
 --ip x.x.x.x 指定服务端IP [-app] 收集应用程序   
 --ip x.x.x.x [-app] --name 姓名 --addr 位置 [--desc 备注]    
 ![帮助](31.png)
-
